@@ -1,0 +1,26 @@
+/* Import fonts from Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Raleway:wght@300;400;500;700");
+
+/* Importing all components file */
+@import url("components/cards.css");
+
+/* General for fonts and colors */
+body {
+  background-image: url("https://images.pexels.com/photos/34456841/pexels-photo-34456841.jpeg");
+  background-size: cover;
+  background-position: 0%;
+  justify-content: center;
+  margin: 20px;
+  font-family: 'Open Sans', sans-serif;
+}
+h1, h2, h3 {
+  text-align: center;
+  color: #2a2929;
+  font-family: Raleway, Helvetica, sans-serif;
+}
+a {
+  text-decoration: none;
+}
+.text-center {
+  text-align: center;
+}
